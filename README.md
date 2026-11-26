@@ -1,7 +1,7 @@
 # Petshop AUmeida
 
-- Site: https://patrikcalmeida.github.io/projetofsweb/
-- Código: https://github.com/patrikcalmeida/projetofsweb
+- Site: https://patrikcalmeida.github.io/projetofswebfase2/
+- Código: https://github.com/patrikcalmeida/projetofswebfase2
 
 ## Ajuda: funcionalidades
 - **index.html**: página inicial com carrossel de imagens e links para as outras páginas.
